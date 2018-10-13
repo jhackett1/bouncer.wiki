@@ -9,6 +9,6 @@ Bouncer will then check the database's collection of attendees for a matching em
 * If it finds one, it will send a magic link to the email.
 * If it doesn't, the user will get an 'unauthorised' response
 
-# Accepting a token
+## Accepting a token
 
 The next time the user makes a request to the bouncer API, it will confirm their token is valid.
