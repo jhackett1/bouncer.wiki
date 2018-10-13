@@ -1,3 +1,5 @@
+![Intended user journey for authentication and onboarding](https://trello-attachments.s3.amazonaws.com/5ba7ce1a59976273f6e656a9/5bc1c2302eb45d49ec3c2df0/1f11559acf3a60901cd2ef6daf8897a5/Screen_Shot_2018-10-13_at_23.40.21.png)
+
 ## Requesting a token
 
 Make a POST request to the `/auth` route, passing a key `user` in the body of the request.
